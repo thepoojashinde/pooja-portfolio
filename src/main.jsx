@@ -10,7 +10,7 @@ import "./styles.css";
 const profile = {
   name: "Pooja Shinde",
   email: "poojashindeps213@gmail.com",
-  location: "India · Open to remote and Pune opportunities",
+  location: "India · Open to remote and On-site opportunities",
   github: "https://github.com/thepoojashinde",
   linkedin: "https://www.linkedin.com/in/the-pooja-shinde/",
   substack: "https://substack.com/@thedumpstersdiary",
