@@ -62,7 +62,7 @@ const writing = [
     description: "A reflection on change, departures and letting go, beginning with the thought that life may be an act of letting go.",
     label: "Read on Substack",
     href: "https://substack.com/@thedumpstersdiary/p-227941871",
-    image: "/images/two-suitcases.webp",
+    image: "/images/two-suitcases.jpg",
     imageAlt: "Article cover image for 2 suitcases"
   },
   {
