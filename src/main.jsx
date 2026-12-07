@@ -89,7 +89,7 @@ const writing = [
     description: "A nostalgic note about handwritten letters, old routines, childhood rituals and the comfort of a world that moved more slowly.",
     label: "Read on Substack",
     href: "https://substack.com/@thedumpstersdiary/p-201997383",
-    image: "/images/life-slower.webp",
+    image: "/images/life-slower.jpg",
     imageAlt: "Article cover image for Times when life felt slower"
   }
 ];
